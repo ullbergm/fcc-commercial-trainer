@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.5.0](https://github.com/ullbergm/fcc-commercial-trainer/compare/v2.4.1...v2.5.0) (2026-12-06)
+
+
+### Features
+
+* **engine:** run a mock exam against the real exam's time limit ([0917490](https://github.com/ullbergm/fcc-commercial-trainer/commit/0917490f56d182a078a9ebf27f29d89bfa469cbd))
+* **engine:** warn when a numeric answer stands out from its distractors ([0917490](https://github.com/ullbergm/fcc-commercial-trainer/commit/0917490f56d182a078a9ebf27f29d89bfa469cbd))
+
+
+### Bug Fixes
+
+* **engine:** stop auto-merge lapsing on Dependabot bumps that edit a workflow ([0917490](https://github.com/ullbergm/fcc-commercial-trainer/commit/0917490f56d182a078a9ebf27f29d89bfa469cbd))
+* sync trainer-engine v2.4.0 ([0917490](https://github.com/ullbergm/fcc-commercial-trainer/commit/0917490f56d182a078a9ebf27f29d89bfa469cbd))
+
 ## [2.4.1](https://github.com/ullbergm/fcc-commercial-trainer/compare/v2.4.0...v2.4.1) (2026-09-27)
 
 
