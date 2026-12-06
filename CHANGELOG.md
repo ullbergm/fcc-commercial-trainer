@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.6.0](https://github.com/ullbergm/fcc-commercial-trainer/compare/v2.5.0...v2.6.0) (2026-12-06)
+
+
+### Features
+
+* **engine:** bottom tab bar on phones and wider panel layouts on desktop ([5d425f0](https://github.com/ullbergm/fcc-commercial-trainer/commit/5d425f0ac8f1dc4d047becd40876805f458f8246))
+
+
+### Bug Fixes
+
+* sync trainer-engine v2.5.0 ([5d425f0](https://github.com/ullbergm/fcc-commercial-trainer/commit/5d425f0ac8f1dc4d047becd40876805f458f8246))
+
 ## [2.5.0](https://github.com/ullbergm/fcc-commercial-trainer/compare/v2.4.1...v2.5.0) (2026-12-06)
 
 
