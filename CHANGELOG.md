@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.6.1](https://github.com/ullbergm/fcc-commercial-trainer/compare/v2.6.0...v2.6.1) (2026-12-06)
+
+
+### Bug Fixes
+
+* **engine:** open the About page when the app loads straight at it ([9917b07](https://github.com/ullbergm/fcc-commercial-trainer/commit/9917b07415b0c4079d97fe13e23ce01c2de7a111))
+* sync trainer-engine v2.5.1 ([9917b07](https://github.com/ullbergm/fcc-commercial-trainer/commit/9917b07415b0c4079d97fe13e23ce01c2de7a111))
+
 ## [2.6.0](https://github.com/ullbergm/fcc-commercial-trainer/compare/v2.5.0...v2.6.0) (2026-12-06)
 
 
